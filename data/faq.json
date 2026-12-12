@@ -1,0 +1,221 @@
+{
+  "_meta": {
+    "description": "Bộ câu hỏi thường gặp (FAQ) - Nghị định 168/2024/NĐ-CP. Khớp điểm cao -> trả lời trực tiếp, không gọi LLM.",
+    "nguon": "Nghị định 168/2024/NĐ-CP (ban hành 26/12/2024, hiệu lực 01/01/2025)",
+    "last_checked": "2026-10-24",
+    "luu_y": "Trường 'verified' = false nghĩa là cần đối chiếu lại Khoản/Điểm với văn bản gốc trong data/docs trước khi bảo vệ luận văn. Nghị định 168 đã có văn bản sửa đổi (ví dụ NĐ 336/2025) - kiểm tra lại nếu bổ sung văn bản mới."
+  },
+  "items": [
+    {
+      "id": "xm_den_do",
+      "category": "den_tin_hieu",
+      "vehicle": "xe_may",
+      "questions": [
+        "Xe máy vượt đèn đỏ bị phạt bao nhiêu?",
+        "Đi xe máy vượt đèn đỏ phạt bao nhiêu tiền",
+        "Mức phạt lỗi vượt đèn đỏ xe máy",
+        "Xe máy không chấp hành đèn tín hiệu giao thông bị phạt thế nào",
+        "Vượt đèn vàng xe máy có bị phạt không",
+        "xe may vuot den do phat bao nhieu"
+      ],
+      "answer": "**Xe mô tô, xe gắn máy không chấp hành hiệu lệnh của đèn tín hiệu giao thông (vượt đèn đỏ):**\n- Mức phạt: **4.000.000 – 6.000.000 đồng** (Điều 7, Khoản 7, Điểm c Nghị định 168).\n- Trừ **04 điểm** giấy phép lái xe (Điều 7, Khoản 13, Điểm b).\n- Nếu **gây tai nạn giao thông**: phạt **10.000.000 – 14.000.000 đồng** (Điều 7, Khoản 10) và trừ **10 điểm** GPLX (Điều 7, Khoản 13, Điểm d).",
+      "can_cu": "Chương II > Mục 1 > Điều 7 > Khoản 7 > Điểm c",
+      "related": ["oto_den_do", "xd_den_do"],
+      "verified": false
+    },
+    {
+      "id": "oto_den_do",
+      "category": "den_tin_hieu",
+      "vehicle": "o_to",
+      "questions": [
+        "Ô tô vượt đèn đỏ bị phạt bao nhiêu?",
+        "Lái xe hơi vượt đèn đỏ phạt bao nhiêu",
+        "Mức phạt ô tô không chấp hành đèn tín hiệu",
+        "o to vuot den do phat bao nhieu"
+      ],
+      "answer": "**Xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông:**\n- Mức phạt: **18.000.000 – 20.000.000 đồng** (Điều 6, Khoản 9 Nghị định 168).\n- Trừ **04 điểm** giấy phép lái xe (Điều 6, Khoản 16).\n- Nếu **gây tai nạn giao thông**: phạt **20.000.000 – 22.000.000 đồng** (Điều 6, Khoản 10) và trừ **10 điểm** GPLX.",
+      "can_cu": "Chương II > Mục 1 > Điều 6 > Khoản 9",
+      "related": ["xm_den_do"],
+      "verified": false
+    },
+    {
+      "id": "xd_den_do",
+      "category": "den_tin_hieu",
+      "vehicle": "xe_dap",
+      "questions": [
+        "Xe đạp vượt đèn đỏ bị phạt bao nhiêu?",
+        "Đi xe đạp điện vượt đèn đỏ phạt bao nhiêu",
+        "Xe đạp máy không chấp hành đèn tín hiệu"
+      ],
+      "answer": "**Xe đạp, xe đạp máy (gồm xe đạp điện), xe thô sơ khác không chấp hành hiệu lệnh của đèn tín hiệu giao thông:**\n- Mức phạt: **150.000 – 250.000 đồng** (Điều 9 Nghị định 168).",
+      "can_cu": "Chương II > Mục 1 > Điều 9",
+      "related": ["xm_den_do"],
+      "verified": false
+    },
+    {
+      "id": "xm_nong_do_con",
+      "category": "nong_do_con",
+      "vehicle": "xe_may",
+      "questions": [
+        "Xe máy vi phạm nồng độ cồn bị phạt bao nhiêu?",
+        "Uống rượu bia đi xe máy phạt bao nhiêu",
+        "Mức phạt nồng độ cồn xe máy",
+        "Thổi nồng độ cồn xe máy bị phạt thế nào",
+        "Uống bia lái xe máy có bị tước bằng không",
+        "xe may nong do con phat bao nhieu"
+      ],
+      "answer": "**Người điều khiển xe mô tô, xe gắn máy có nồng độ cồn (Điều 7 Nghị định 168):**\n- **Mức 1** – chưa vượt 50 mg/100 ml máu hoặc chưa vượt 0,25 mg/1 lít khí thở: phạt **2.000.000 – 3.000.000 đồng** (Khoản 6, Điểm a); trừ **04 điểm** GPLX (Khoản 13, Điểm b).\n- **Mức 2** – vượt 50 đến 80 mg/100 ml máu hoặc vượt 0,25 đến 0,4 mg/1 lít khí thở: phạt **6.000.000 – 8.000.000 đồng** (Khoản 8, Điểm b); trừ **10 điểm** GPLX (Khoản 13, Điểm d).\n- **Mức 3** – vượt 80 mg/100 ml máu hoặc vượt 0,4 mg/1 lít khí thở: phạt **8.000.000 – 10.000.000 đồng** (Khoản 9, Điểm d); **tước GPLX 22 – 24 tháng** (Khoản 12, Điểm c).",
+      "can_cu": "Chương II > Mục 1 > Điều 7 > Khoản 6, 8, 9",
+      "related": ["oto_nong_do_con"],
+      "verified": false
+    },
+    {
+      "id": "oto_nong_do_con",
+      "category": "nong_do_con",
+      "vehicle": "o_to",
+      "questions": [
+        "Ô tô vi phạm nồng độ cồn phạt bao nhiêu?",
+        "Uống rượu lái ô tô bị phạt bao nhiêu",
+        "Mức phạt nồng độ cồn ô tô",
+        "Lái xe hơi có nồng độ cồn bị tước bằng bao lâu",
+        "o to nong do con phat bao nhieu"
+      ],
+      "answer": "**Người điều khiển xe ô tô có nồng độ cồn (Điều 6 Nghị định 168):**\n- **Mức 1** – chưa vượt 50 mg/100 ml máu hoặc chưa vượt 0,25 mg/1 lít khí thở: phạt **6.000.000 – 8.000.000 đồng** (Khoản 6, Điểm c); trừ **04 điểm** GPLX.\n- **Mức 2** – vượt 50 đến 80 mg/100 ml máu hoặc vượt 0,25 đến 0,4 mg/1 lít khí thở: phạt **18.000.000 – 20.000.000 đồng** (Khoản 9, Điểm a); trừ **10 điểm** GPLX (Khoản 16, Điểm d).\n- **Mức 3** – vượt 80 mg/100 ml máu hoặc vượt 0,4 mg/1 lít khí thở: phạt **30.000.000 – 40.000.000 đồng** (Khoản 11, Điểm a); **tước GPLX 22 – 24 tháng** (Khoản 15, Điểm c).",
+      "can_cu": "Chương II > Mục 1 > Điều 6 > Khoản 6, 9, 11",
+      "related": ["xm_nong_do_con"],
+      "verified": false
+    },
+    {
+      "id": "xm_mu_bao_hiem",
+      "category": "mu_bao_hiem",
+      "vehicle": "xe_may",
+      "questions": [
+        "Không đội mũ bảo hiểm bị phạt bao nhiêu?",
+        "Đi xe máy không đội nón bảo hiểm phạt bao nhiêu",
+        "Đội mũ bảo hiểm không cài quai có bị phạt không",
+        "Chở người ngồi sau không đội mũ bảo hiểm phạt bao nhiêu",
+        "khong doi mu bao hiem phat bao nhieu"
+      ],
+      "answer": "**Xe mô tô, xe gắn máy – lỗi mũ bảo hiểm (Điều 7, Khoản 2 Nghị định 168):**\n- Người điều khiển **không đội mũ bảo hiểm** hoặc đội nhưng **không cài quai đúng quy cách**: phạt **400.000 – 600.000 đồng** (Điểm h).\n- **Chở người ngồi sau** không đội mũ bảo hiểm hoặc đội không cài quai đúng quy cách: phạt **400.000 – 600.000 đồng** (Điểm i).",
+      "can_cu": "Chương II > Mục 1 > Điều 7 > Khoản 2 > Điểm h, i",
+      "related": [],
+      "verified": false
+    },
+    {
+      "id": "xm_dien_thoai",
+      "category": "dien_thoai",
+      "vehicle": "xe_may",
+      "questions": [
+        "Đi xe máy dùng điện thoại bị phạt bao nhiêu?",
+        "Vừa lái xe máy vừa nghe điện thoại phạt bao nhiêu",
+        "Cầm điện thoại khi đi xe máy có bị phạt không",
+        "xe may dung dien thoai phat bao nhieu"
+      ],
+      "answer": "**Xe mô tô, xe gắn máy – người điều khiển dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khi đang chạy trên đường:**\n- Mức phạt: **800.000 – 1.000.000 đồng** (Điều 7, Khoản 4, Điểm đ Nghị định 168).\n- Trừ **04 điểm** GPLX (Điều 7, Khoản 13, Điểm b).\n- Nếu **gây tai nạn giao thông**: phạt **10.000.000 – 14.000.000 đồng** (Điều 7, Khoản 10) và trừ **10 điểm** GPLX.",
+      "can_cu": "Chương II > Mục 1 > Điều 7 > Khoản 4 > Điểm đ",
+      "related": ["oto_dien_thoai"],
+      "verified": false
+    },
+    {
+      "id": "oto_dien_thoai",
+      "category": "dien_thoai",
+      "vehicle": "o_to",
+      "questions": [
+        "Lái ô tô dùng điện thoại phạt bao nhiêu?",
+        "Vừa lái xe hơi vừa nghe điện thoại có bị phạt không",
+        "Tài xế ô tô cầm điện thoại khi lái xe bị phạt thế nào"
+      ],
+      "answer": "**Xe ô tô – người điều khiển dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khi xe đang di chuyển:**\n- Mức phạt: **4.000.000 – 6.000.000 đồng** (Điều 6, Khoản 5, Điểm h Nghị định 168).\n- Trừ **04 điểm** GPLX.\n- Nếu **gây tai nạn giao thông**: phạt **20.000.000 – 22.000.000 đồng** (Điều 6, Khoản 10) và trừ **10 điểm** GPLX.",
+      "can_cu": "Chương II > Mục 1 > Điều 6 > Khoản 5 > Điểm h",
+      "related": ["xm_dien_thoai"],
+      "verified": false
+    },
+    {
+      "id": "xm_cho_3_nguoi",
+      "category": "cho_nguoi",
+      "vehicle": "xe_may",
+      "questions": [
+        "Chở 3 người trên xe máy bị phạt bao nhiêu?",
+        "Đi xe máy kẹp ba phạt bao nhiêu",
+        "Xe máy chở quá số người quy định"
+      ],
+      "answer": "**Xe mô tô, xe gắn máy chở theo từ 03 người trở lên trên xe:**\n- Mức phạt: **600.000 – 800.000 đồng** (Điều 7, Khoản 3, Điểm b Nghị định 168).\n- Trừ **02 điểm** GPLX (Điều 7, Khoản 13, Điểm a).",
+      "can_cu": "Chương II > Mục 1 > Điều 7 > Khoản 3 > Điểm b",
+      "related": [],
+      "verified": false
+    },
+    {
+      "id": "xm_nguoc_chieu",
+      "category": "nguoc_chieu",
+      "vehicle": "xe_may",
+      "questions": [
+        "Xe máy đi ngược chiều bị phạt bao nhiêu?",
+        "Đi ngược chiều đường một chiều xe máy phạt bao nhiêu",
+        "Xe máy đi vào đường có biển cấm đi ngược chiều"
+      ],
+      "answer": "**Xe mô tô, xe gắn máy đi ngược chiều của đường một chiều hoặc đi ngược chiều trên đường có biển \"Cấm đi ngược chiều\":**\n- Mức phạt: **4.000.000 – 6.000.000 đồng** (Điều 7, Khoản 7 Nghị định 168).\n- Trừ **04 điểm** GPLX.",
+      "can_cu": "Chương II > Mục 1 > Điều 7 > Khoản 7",
+      "related": [],
+      "verified": false
+    },
+    {
+      "id": "khong_co_gplx",
+      "category": "giay_to",
+      "vehicle": "tat_ca",
+      "questions": [
+        "Không có bằng lái xe bị phạt bao nhiêu?",
+        "Không có giấy phép lái xe máy phạt bao nhiêu",
+        "Lái ô tô không có bằng lái phạt bao nhiêu",
+        "Dùng bằng lái đã bị trừ hết điểm bị phạt thế nào",
+        "khong co bang lai phat bao nhieu"
+      ],
+      "answer": "**Không có giấy phép lái xe hoặc sử dụng GPLX đã bị trừ hết điểm (Điều 18 Nghị định 168):**\n- Xe mô tô hai bánh dung tích xi-lanh **đến 125 cm³** (hoặc động cơ điện đến 11 kW): phạt **2.000.000 – 4.000.000 đồng** (Khoản 5, Điểm a).\n- Xe mô tô hai bánh dung tích xi-lanh **trên 125 cm³** (hoặc động cơ điện trên 11 kW): phạt **6.000.000 – 8.000.000 đồng** (Khoản 7, Điểm b).\n- **Xe ô tô**: phạt **18.000.000 – 20.000.000 đồng** (Khoản 9, Điểm b).",
+      "can_cu": "Chương II > Mục 2 > Điều 18 > Khoản 5, 7, 9",
+      "related": ["khong_mang_giay_to"],
+      "verified": false
+    },
+    {
+      "id": "khong_mang_giay_to",
+      "category": "giay_to",
+      "vehicle": "xe_may",
+      "questions": [
+        "Quên mang bằng lái xe máy bị phạt bao nhiêu?",
+        "Không mang theo giấy đăng ký xe (cà vẹt) phạt bao nhiêu",
+        "Không mang giấy tờ xe máy bị phạt thế nào"
+      ],
+      "answer": "**Xe mô tô, xe gắn máy – không mang theo giấy tờ (Điều 18, Khoản 2 Nghị định 168):**\n- **Không mang theo giấy phép lái xe**: phạt **200.000 – 300.000 đồng**.\n- **Không mang theo chứng nhận đăng ký xe** (cà vẹt): phạt **200.000 – 300.000 đồng** (Điểm c).",
+      "can_cu": "Chương II > Mục 2 > Điều 18 > Khoản 2",
+      "related": ["khong_co_gplx", "bao_hiem_tnds"],
+      "verified": false
+    },
+    {
+      "id": "bao_hiem_tnds",
+      "category": "giay_to",
+      "vehicle": "tat_ca",
+      "questions": [
+        "Không có bảo hiểm xe máy bị phạt bao nhiêu?",
+        "Không mang bảo hiểm trách nhiệm dân sự ô tô phạt bao nhiêu",
+        "Bảo hiểm xe hết hạn có bị phạt không"
+      ],
+      "answer": "**Không có / không mang theo chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới còn hiệu lực (Điều 18 Nghị định 168):**\n- **Xe mô tô, xe gắn máy**: phạt **200.000 – 300.000 đồng** (Khoản 2, Điểm a – không mang; Điểm b – không có).\n- **Xe ô tô**: phạt **400.000 – 600.000 đồng** (Khoản 4, Điểm b – không mang; Điểm c – không có).",
+      "can_cu": "Chương II > Mục 2 > Điều 18 > Khoản 2, 4",
+      "related": ["khong_mang_giay_to"],
+      "verified": false
+    },
+    {
+      "id": "hieu_luc_nd168",
+      "category": "chung",
+      "vehicle": "tat_ca",
+      "questions": [
+        "Nghị định 168 có hiệu lực từ khi nào?",
+        "Nghị định 168 ban hành ngày nào",
+        "Nghị định 168 thay thế nghị định nào",
+        "Nghị định 168 quy định về cái gì"
+      ],
+      "answer": "**Nghị định 168/2024/NĐ-CP:**\n- Quy định xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ; trừ điểm, phục hồi điểm giấy phép lái xe.\n- Ban hành ngày **26/12/2024**, có hiệu lực từ **01/01/2025**.\n- Thay thế các quy định xử phạt giao thông đường bộ tại Nghị định 100/2019/NĐ-CP (sửa đổi bởi Nghị định 123/2021/NĐ-CP).",
+      "can_cu": "Chương I > Điều 1; Chương IV (Điều khoản thi hành)",
+      "related": [],
+      "verified": false
+    }
+  ]
+}

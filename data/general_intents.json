@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "description": "Bộ câu hỏi chung (small talk / meta). 'keywords' = khớp nhanh không dấu, 'examples' = khớp ngữ nghĩa bằng embedding."
+  },
+  "intents": [
+    {
+      "id": "greeting",
+      "keywords": ["xin chao", "chao", "chao ban", "chao bot", "hello", "hi", "hey", "alo", "helo"],
+      "examples": ["Xin chào", "Chào bạn", "Chào buổi sáng", "Hello bot", "Có ai ở đây không"],
+      "responses": [
+        "Xin chào! 👋 Mình là trợ lý tra cứu **Nghị định 168/2024/NĐ-CP** về xử phạt vi phạm giao thông đường bộ. Bạn muốn hỏi về lỗi vi phạm nào?",
+        "Chào bạn! Mình có thể giúp tra cứu mức phạt, trừ điểm GPLX theo Nghị định 168. Bạn cứ hỏi nhé, ví dụ: *\"Xe máy vượt đèn đỏ phạt bao nhiêu?\"*"
+      ]
+    },
+    {
+      "id": "thanks",
+      "keywords": ["cam on", "cam on ban", "thanks", "thank you", "tks", "thank", "camon", "ok cam on"],
+      "examples": ["Cảm ơn bạn nhiều", "Cảm ơn nhé, hữu ích lắm", "Thanks bot"],
+      "responses": [
+        "Rất vui được giúp bạn! Nếu còn thắc mắc về lỗi vi phạm khác, cứ hỏi tiếp nhé. 🚦",
+        "Không có gì! Chúc bạn lái xe an toàn. 🛵"
+      ]
+    },
+    {
+      "id": "goodbye",
+      "keywords": ["tam biet", "bye", "goodbye", "hen gap lai", "bai bai", "pp"],
+      "examples": ["Tạm biệt nhé", "Mình đi đây", "Hẹn gặp lại"],
+      "responses": [
+        "Tạm biệt! Chúc bạn thượng lộ bình an. 👋",
+        "Hẹn gặp lại bạn. Nhớ đội mũ bảo hiểm nhé! ⛑️"
+      ]
+    },
+    {
+      "id": "about_bot",
+      "keywords": ["ban la ai", "may la ai", "ban la gi", "who are you", "gioi thieu"],
+      "examples": ["Bạn là ai?", "Bạn là bot gì vậy", "Giới thiệu về bạn đi", "Bạn được tạo ra để làm gì"],
+      "responses": [
+        "Mình là chatbot hỏi đáp về **Nghị định 168/2024/NĐ-CP** – quy định xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ và trừ điểm, phục hồi điểm giấy phép lái xe. Mình chạy bằng mô hình ngôn ngữ cục bộ (Ollama) kết hợp tìm kiếm văn bản luật (RAG)."
+      ]
+    },
+    {
+      "id": "capabilities",
+      "keywords": ["ban lam duoc gi", "ban giup duoc gi", "huong dan su dung", "help", "tro giup"],
+      "examples": [
+        "Bạn có thể giúp gì cho tôi",
+        "Tôi nên hỏi gì",
+        "Cách sử dụng chatbot này",
+        "Bạn trả lời được những câu hỏi nào"
+      ],
+      "responses": [
+        "Mình có thể giúp bạn:\n- Tra **mức phạt tiền** cho từng hành vi vi phạm (vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm, điện thoại, giấy tờ xe…).\n- Cho biết **số điểm GPLX bị trừ** hoặc thời hạn **tước bằng lái**.\n- Trích dẫn **Điều, Khoản, Điểm** tương ứng trong Nghị định 168.\n\n💡 Để có câu trả lời chính xác, hãy nêu rõ **loại phương tiện** (xe máy, ô tô, xe đạp…) và **hành vi** cụ thể."
+      ]
+    },
+    {
+      "id": "how_to_ask",
+      "keywords": ["hoi the nao", "hoi sao", "vi du cau hoi"],
+      "examples": ["Hỏi như thế nào cho đúng", "Cho tôi ví dụ câu hỏi", "Tôi không biết hỏi gì"],
+      "responses": [
+        "Bạn có thể hỏi theo mẫu: **[loại phương tiện] + [hành vi] + phạt bao nhiêu?**\nVí dụ:\n- Xe máy vượt đèn đỏ phạt bao nhiêu?\n- Ô tô có nồng độ cồn mức 2 bị phạt thế nào?\n- Không mang bằng lái xe máy phạt bao nhiêu?"
+      ]
+    },
+    {
+      "id": "disclaimer",
+      "keywords": ["co chinh xac khong", "tin duoc khong", "dung khong"],
+      "examples": ["Câu trả lời của bạn có chính xác không", "Thông tin này có đáng tin không", "Tôi có thể dùng câu trả lời để khiếu nại không"],
+      "responses": [
+        "Câu trả lời được tổng hợp từ văn bản Nghị định 168/2024/NĐ-CP trong cơ sở dữ liệu của mình, kèm trích dẫn Điều/Khoản để bạn tự đối chiếu. Thông tin chỉ mang tính tham khảo; quyết định xử phạt cụ thể do người có thẩm quyền ban hành. Với trường hợp cần khiếu nại, bạn nên tham khảo ý kiến luật sư hoặc cơ quan chức năng."
+      ]
+    },
+    {
+      "id": "out_of_scope",
+      "keywords": [],
+      "examples": [
+        "Hôm nay thời tiết thế nào",
+        "Kể cho tôi một câu chuyện cười",
+        "Viết code Python giúp tôi",
+        "Giá vàng hôm nay bao nhiêu",
+        "Nấu phở như thế nào",
+        "Ai sẽ vô địch World Cup",
+        "Giải bài toán này giúp tôi",
+        "Tư vấn mua xe nào tốt"
+      ],
+      "responses": [
+        "Xin lỗi, mình chỉ hỗ trợ tra cứu **Nghị định 168/2024/NĐ-CP** về xử phạt vi phạm giao thông đường bộ. Bạn có câu hỏi nào về mức phạt hay trừ điểm GPLX không?"
+      ]
+    }
+  ]
+}
